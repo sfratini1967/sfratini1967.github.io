@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Igor — home server personale di Stefano Fratini</title>
+<style>
+  body{font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;max-width:760px;margin:0 auto;padding:32px 20px;color:#1d2433;background:#fafbfc}
+  h1{font-size:1.8em;margin-bottom:.2em}
+  h2{margin-top:2em;border-bottom:1px solid #dde1e7;padding-bottom:.2em}
+  small,.meta{color:#5a6577}
+  code{background:#eef1f5;padding:1px 5px;border-radius:4px}
+</style>
+</head>
+<body>
+
+<h1>Igor</h1>
+<p class="meta">Applicazione personale di Stefano Fratini · uso privato, non commerciale</p>
+
+<p>Igor è l'insieme di strumenti che gestiscono il mio home server personale (un portatile Lenovo con Debian Linux nella mia rete domestica): manutenzione, automazioni e backup. Non è un servizio offerto ad altre persone: l'unico utente è il titolare.</p>
+
+<h2 id="servizi">Cosa fa con Google</h2>
+<p>Igor usa le API di Google Drive per salvare i <strong>backup cifrati</strong> del server nel Google Drive del titolare. L'accesso richiesto è limitato all'ambito <code>drive.file</code>: Igor può vedere e modificare <strong>solo i file che crea direttamente</strong> (l'archivio dei backup) e non ha accesso a nessun altro file del Drive.</p>
+
+<h2 id="privacy">Informativa sulla privacy</h2>
+<p><small>Ultimo aggiornamento: 13 dicembre 2026</small></p>
+<ul>
+  <li><strong>Dati trattati.</strong> Configurazioni del server e file applicativi personali del titolare, salvati come backup. Prima del caricamento i dati sono cifrati sul server con <code>restic</code>; Google conserva solo dati cifrati.</li>
+  <li><strong>Dati Google utilizzati.</strong> Solo i file creati da Igor nel Drive del titolare (ambito <code>drive.file</code>). Nessuna lettura di altri file, email, contatti o dati del profilo oltre a quanto necessario per l'autorizzazione.</li>
+  <li><strong>Finalità.</strong> Esclusivamente backup e ripristino del server personale.</li>
+  <li><strong>Condivisione.</strong> I dati non vengono venduti, ceduti né condivisi con terzi, e non sono usati per pubblicità o per addestrare modelli.</li>
+  <li><strong>Conservazione.</strong> I backup seguono una rotazione automatica (giornalieri, settimanali, mensili) e restano nel Drive del titolare, che può eliminarli in qualsiasi momento.</li>
+  <li><strong>Revoca.</strong> L'autorizzazione può essere revocata in ogni momento da <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li>L'uso dei dati ricevuti dalle API di Google rispetta le <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, inclusi i requisiti di uso limitato.</li>
+</ul>
+
+<h2 id="contatti">Contatti</h2>
+<p>Stefano Fratini — <a href="mailto:sfratini1967@gmail.com">sfratini1967@gmail.com</a></p>
+
+</body>
+</html>
